@@ -34,7 +34,7 @@ This pipeline can be executed in two different environments: Cloud or Local. The
 Before either track, clone this repository:
 
 ```bash
-git clone https://github.com/domi-zc/DENG.git
+git clone https://github.com/NoahZemljic/Data-Engineering-Project.git
 cd DENG
 ```
 
