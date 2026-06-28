@@ -35,7 +35,7 @@ Before either track, clone this repository:
 
 ```bash
 git clone https://github.com/NoahZemljic/Data-Engineering-Project.git
-cd DENG
+cd Data-Engineering-Project
 ```
 
 ### For Development Only (Optional)
